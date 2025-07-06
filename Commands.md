@@ -1,3 +1,9 @@
+# Commands
+   
+   Below is a quick list of some commands in LibHPD to get you started. It is highly recommended that you understand /proc/stat to a minimum degree before attempting to use these. You should also read the source files to get a better understanding of the commands.
+
+***
+
 ## cpust
 `int cpust(int stat, int core)`
 
