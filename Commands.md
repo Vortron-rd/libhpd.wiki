@@ -1,0 +1,1 @@
+Most commands in LibHPD parse /proc files and calculate answers from there.
